@@ -1,0 +1,78 @@
+/* الإعدادات: هيدر مسطح ومجموعات واضحة بلغة التصميم الجديد */
+html:root[data-theme] body #page-settings:not(#xa):not(#xb):not(#xc) .plain-header { position: relative; display: flex !important; flex-direction: column; align-items: flex-start; justify-content: center; gap: 2px; min-height: 0 !important; margin: 6px 2px 12px !important; padding: 4px 4px 14px !important; border: 0 !important; border-bottom: 1px solid var(--line) !important; border-radius: 0 !important; background: none !important; box-shadow: none !important; color: var(--ink) !important; overflow: visible; text-align: start !important; }
+html:root[data-theme] body #page-settings:not(#xa):not(#xb):not(#xc) .plain-header::before { content: none !important; display: none !important; }
+html:root[data-theme] body #page-settings:not(#xa):not(#xb):not(#xc) .plain-header::after { content: "" !important; position: absolute !important; inset: auto auto -1px 4px !important; inset-inline-start: 4px !important; width: 44px !important; height: 2px !important; border-radius: 2px; background: var(--gold) !important; opacity: 1 !important; transform: none !important; }
+html:root[data-theme] body #page-settings:not(#xa):not(#xb):not(#xc) .plain-header .brand { font-family: "Tajawal", system-ui, sans-serif; font-size: 24px !important; font-weight: 800; line-height: 1.3; color: var(--ink) !important; }
+html:root[data-theme] body #page-settings:not(#xa):not(#xb):not(#xc) .plain-header .brand::before { content: none !important; display: none !important; }
+html:root[data-theme] body #page-settings:not(#xa):not(#xb):not(#xc) .plain-header .date { margin: 0; padding: 0 !important; border: 0 !important; background: none !important; color: var(--muted) !important; font-size: 13px; font-weight: 500; }
+:root[data-theme="light"][data-time-scene="night"] body:has(#page-settings.active) { background: var(--page) !important; }
+/* عناوين المجموعات كبطاقات قابلة للفتح */
+html:root[data-theme] body #page-settings .settings-section-toggle { position: relative; display: flex; align-items: center; justify-content: space-between; width: 100%; min-height: 62px; margin: 8px 0 0; padding: 12px 16px 28px; border: 1px solid var(--line); border-inline-start: 1px solid var(--line); border-radius: 18px; background: var(--surface); box-shadow: none; color: var(--ink) !important; font-family: "Tajawal", system-ui, sans-serif; font-size: 17px; font-weight: 800; text-align: start; }
+html:root[data-theme] body #page-settings .settings-section-toggle::before { position: absolute; inset-inline-start: 16px; bottom: 11px; color: var(--muted); font-size: 12px; font-weight: 500; }
+html:root[data-theme] body #page-settings .settings-section-toggle::after { display: grid; place-items: center; width: 32px; height: 32px; margin-top: -8px; border: 1px solid var(--line); border-radius: 50%; background: var(--surface-soft); color: var(--gold-dark); font-size: 16px; line-height: 1; }
+html:root[data-theme] body #page-settings:not(#xa):not(#xb) .settings-section-toggle[aria-expanded="true"] { border-color: var(--gold) !important; border-radius: 18px 18px 0 0 !important; border-bottom-color: var(--line) !important; margin-bottom: 0 !important; }
+html:root[data-theme] body #page-settings .settings-section-toggle[aria-expanded="true"] + .settings-card { margin: 0 0 6px !important; border-top: 0 !important; border-radius: 0 0 18px 18px !important; border-color: var(--gold) !important; box-shadow: none !important; }
+html:not([lang="en"]) body #page-settings .settings-section-toggle[aria-controls="settingsSectionPanel1"]::before { content: "الاهتزاز"; }
+html:not([lang="en"]) body #page-settings .settings-section-toggle[aria-controls="settingsSectionPanel2"]::before { content: "الوضع واللغة وتنسيق الوقت والاهتزاز"; }
+html:not([lang="en"]) body #page-settings .settings-section-toggle[aria-controls="settingsSectionPanel3"]::before { content: "طريقة الحساب والموقع والمتابعة"; }
+html:not([lang="en"]) body #page-settings .settings-section-toggle[aria-controls="settingsSectionPanel4"]::before { content: "تذكيرات الصلاة والأذكار"; }
+html:not([lang="en"]) body #page-settings .settings-section-toggle[aria-controls="settingsSectionPanel6"]::before { content: "النسخ الاحتياطي وإدارة البيانات"; }
+html:not([lang="en"]) body #page-settings .settings-section-toggle[aria-controls="settingsSectionPanel5"]::before { content: "الأذان والأصوات والمستوى والاختبار"; }
+html:root[data-theme] body #page-settings:not(#xa):not(#xb) .settings-section-toggle { margin: 8px 0 0 !important; }
+/* الصوت والتنبيهات: عنوان مسطح وبطاقات هادئة بنفس لغة الصفحة */
+html:root[data-theme] body #page-settings .audio-library-heading { position: relative; margin: 22px 2px 10px; padding: 4px 4px 12px; border-bottom: 1px solid var(--line); text-align: start; }
+html:root[data-theme] body #page-settings .audio-library-heading::after { content: ""; position: absolute; inset-inline-start: 4px; bottom: -1px; width: 44px; height: 2px; border-radius: 2px; background: var(--gold); }
+html:root[data-theme] body #page-settings .audio-library-kicker { display: none; }
+html:root[data-theme] body #page-settings .audio-library-heading h2 { margin: 0; font-family: "Tajawal", system-ui, sans-serif; font-size: 22px !important; font-weight: 800; color: var(--ink); }
+html:root[data-theme] body #page-settings .audio-library-heading p { margin: 3px 0 0; color: var(--muted); font-size: 13px; }
+html:root[data-theme] body #page-settings .audio-library-intro { min-height: 0; padding: 12px 14px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface) !important; box-shadow: none; }
+html:root[data-theme] body #page-settings .audio-library-intro-icon { width: 44px; height: 44px; border-radius: 14px; background: var(--surface-soft) !important; color: var(--gold-dark) !important; box-shadow: none; }
+html:root[data-theme] body #page-settings .audio-library-intro-copy small { color: var(--gold-dark) !important; font-size: 12px; }
+html:root[data-theme] body #page-settings .audio-library-intro-copy strong { color: var(--ink) !important; font-size: 17px; }
+html:root[data-theme] body #page-settings .audio-library-intro-copy span { color: var(--muted) !important; font-size: 12px; }
+html:root[data-theme] body #page-settings .master-audio-volume-control { border: 1px solid var(--line) !important; border-radius: 16px; background: var(--surface-soft) !important; box-shadow: none !important; color: var(--ink) !important; }
+html:root[data-theme] body #page-settings .master-audio-volume-control strong,
+html:root[data-theme] body #page-settings .master-audio-volume-control output { color: var(--ink) !important; }
+html:root[data-theme] body #page-settings .master-audio-volume-control small,
+html:root[data-theme] body #page-settings .master-audio-volume-control .audio-volume-scale,
+html:root[data-theme] body #page-settings .master-audio-volume-control .audio-volume-status { color: var(--muted) !important; }
+html:root[data-theme] body #page-settings .master-audio-volume-control output,
+html:root[data-theme] body #page-settings .master-audio-volume-control .audio-mute-toggle { border: 1px solid var(--line) !important; background: var(--surface) !important; color: var(--gold-dark) !important; }
+html:root[data-theme] body #page-settings .master-audio-volume-control .audio-volume-icon { background: var(--surface) !important; color: var(--gold-dark) !important; border: 1px solid var(--line); }
+html:root[data-theme] body #page-settings .audio-group-card { display: grid; gap: 12px; padding: 14px !important; }
+html:root[data-theme] body #page-settings .audio-group-card .audio-library-card { margin: 0; padding: 0 !important; border: 0 !important; background: none !important; box-shadow: none !important; }
+html:root[data-theme] body #page-settings .audio-group-card .optional-audio-manager { margin: 0; }
+
+/* ===== الصوت: مظهر موحّد ومهني ===== */
+html:root[data-theme] body #page-settings #fajrMuezzinRow { border-color: var(--line) !important; background: var(--surface) !important; }
+html:root[data-theme] body #page-settings #fajrMuezzinRow .setting-title { color: var(--ink) !important; }
+
+/* الأصوات الاختيارية */
+html:root[data-theme] body #page-settings .optional-audio-manager { gap: 12px; padding: 16px !important; border: 1px solid var(--line); border-radius: 18px !important; background: var(--surface) !important; box-shadow: none; }
+html:root[data-theme] body #page-settings .optional-audio-heading strong { color: var(--ink); font-size: 16px; font-weight: 800; }
+html:root[data-theme] body #page-settings .optional-audio-heading span { color: var(--muted); font-size: 12px; line-height: 1.7; }
+html:root[data-theme] body #page-settings .optional-audio-storage { padding: 0; border: 0; background: none; color: var(--muted); font-size: 12px; }
+html:root[data-theme] body #page-settings .optional-audio-storage button { padding: 6px 10px; border: 1px solid rgba(155,77,61,.35); border-radius: 999px; color: #c0614e; font-weight: 700; white-space: nowrap; }
+html:root[data-theme] body #page-settings .optional-audio-list { gap: 0; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--surface-soft); }
+html:root[data-theme] body #page-settings .optional-audio-row { gap: 12px; padding: 12px 14px !important; border: 0 !important; border-radius: 0 !important; background: none !important; }
+html:root[data-theme] body #page-settings .optional-audio-row + .optional-audio-row { border-top: 1px solid var(--line) !important; }
+html:root[data-theme] body #page-settings .optional-audio-row strong { color: var(--ink); font-size: 13px; font-weight: 800; }
+html:root[data-theme] body #page-settings .optional-audio-row small { color: var(--muted); font-size: 11px; }
+html:root[data-theme] body #page-settings .optional-audio-row button { min-width: 84px; padding: 8px 10px; border: 1px solid rgba(196,154,85,.5); border-radius: 999px; color: var(--gold-dark); background: rgba(196,154,85,.12); font-size: 12px; font-weight: 800; white-space: nowrap; }
+
+/* مستوى الصوت الرئيسي */
+html:root[data-theme] body #page-settings .master-audio-volume-control { gap: 14px; padding: 16px; border-radius: 18px; }
+html:root[data-theme] body #page-settings .audio-volume-header { grid-template-columns: 44px minmax(0,1fr) auto; }
+html:root[data-theme] body #page-settings .audio-volume-copy strong { font-size: 15px; font-weight: 800; }
+html:root[data-theme] body #page-settings .audio-volume-copy small { font-size: 11px; }
+html:root[data-theme] body #page-settings .master-audio-volume-control output { min-width: 58px; padding: 6px 10px; border-radius: 999px; font-size: 14px; font-variant-numeric: tabular-nums; }
+html:root[data-theme] body #page-settings .master-audio-volume-control input[type="range"] { -webkit-appearance: none; appearance: none; height: 24px; background: none; --vol: 100%; }
+html:root[data-theme] body #page-settings .master-audio-volume-control input[type="range"]::-webkit-slider-runnable-track { height: 8px; border-radius: 999px; background: linear-gradient(to left, var(--gold) 0, var(--gold) var(--vol), var(--line) var(--vol), var(--line) 100%); }
+html:root[data-theme] body #page-settings .master-audio-volume-control input[type="range"]::-webkit-slider-thumb { width: 22px; height: 22px; margin-top: -7px; border: 3px solid var(--surface); background: var(--gold); box-shadow: 0 0 0 1px var(--gold), 0 2px 6px rgba(0,0,0,.3); }
+html:root[data-theme] body #page-settings .master-audio-volume-control input[type="range"]::-moz-range-track { height: 8px; border-radius: 999px; background: var(--line); }
+html:root[data-theme] body #page-settings .master-audio-volume-control input[type="range"]::-moz-range-progress { height: 8px; border-radius: 999px; background: var(--gold); }
+html:root[data-theme] body #page-settings .master-audio-volume-control input[type="range"]::-moz-range-thumb { width: 16px; height: 16px; border: 3px solid var(--surface); background: var(--gold); }
+html:root[data-theme] body #page-settings .audio-volume-scale { margin-top: -6px; font-size: 11px; }
+html:root[data-theme] body #page-settings .audio-mute-toggle { min-height: 36px; padding: 7px 14px; border-radius: 999px; font-size: 12px; font-weight: 800; white-space: nowrap; }
+html:root[data-theme] body #page-settings .audio-volume-status { margin: 0; font-size: 11px; }
+html:root[data-theme] body #page-settings .audio-volume-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
